@@ -1,3 +1,3 @@
 # [Roots](https://github.com/CaidynPaul/cmathlib/wiki#roots)
-# [Normal]()
-# [Power]()
+# [Normal](https://github.com/CaidynPaul/cmathlib/wiki#the-normal-function)
+# [Power](https://github.com/CaidynPaul/cmathlib/wiki#the-power-function)
