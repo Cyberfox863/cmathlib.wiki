@@ -1,0 +1,3 @@
+# Roots
+# Normal
+# Power
