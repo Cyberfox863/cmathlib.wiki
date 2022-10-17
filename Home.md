@@ -14,7 +14,7 @@ def Sqrt(item, noDecimal = False):
 All Functions that use ```noDecimal``` basically return an Integer __without__ rounding.
 All Imports are from python's **cmath** Library
 
-## ```Normal()```
+## The Normal() Function
 
 
 ```py
